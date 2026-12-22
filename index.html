@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="session" content="__NONCE__"><title>PrivacyMirror · Pre-share review</title>
+<link href="/style.css" rel="stylesheet"><script src="/ui.js" defer></script></head><body>
+<header><svg aria-hidden="true" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M3 18Q18-3 33 18Q18 39 3 18ZM18 12a6 6 0 1 0 0 12a6 6 0 1 0 0-12M5 32 31 4"/></svg><b>PrivacyMirror</b><small>Pre-share review</small><span class="grow"></span>
+<button class="quiet" id="history" hidden>History</button><button id="export" hidden>Export JSON</button></header>
+<div role="alert" id="error"></div><main><span class="tag">Local processing · no history</span><h1>Read it like a stranger.</h1><p>Review identifiers and clues that could link a document back to you. The source stays in this local session.</p>
+<div class="grid"><section><div class="line"><h2 class="grow">Original</h2><button id="clear" class="quiet">Clear</button></div><label>Text, Markdown or DOCX<input type="file" id="doc" accept=".txt,.md,.docx"></label><textarea id="text" aria-label="Original text"></textarea>
+<label>Custom phrases, one per line<textarea id="extra" placeholder="Name, employer, neighborhood"></textarea></label><div class="line"><button id="scan">Review</button><button id="example" class="quiet">Example</button></div></section><section id="output"></section></div></main>
+<footer>Mudassir Abbas &nbsp; / &nbsp; PrivacyMirror &nbsp; · &nbsp; No automatic saving</footer>
+<dialog id="drawer"><div class="line"><h2 class="grow">Local history</h2><button id="close" class="quiet">Close</button></div><div id="jobs"></div></dialog></body></html>
